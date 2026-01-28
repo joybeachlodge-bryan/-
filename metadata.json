@@ -1,0 +1,5 @@
+{
+  "name": "Nexus Project Manager",
+  "description": "A modern, AI-powered project management dashboard featuring Kanban boards, analytics, and Gemini-driven task generation.",
+  "requestFramePermissions": []
+}
